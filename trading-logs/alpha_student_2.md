@@ -11,10 +11,10 @@ Appended once per run, beside the daily log. Measures whether the trades we made
 | Metric | Value |
 | --- | --- |
 | Trades measured | 10 (10 still open) |
-| Mean return | +1.65% |
-| Mean excess vs SPY | +7.12% |
-| Mean Jensen's alpha | +6.16% |
-| Total P&L on these trades | $3,041.17 |
+| Mean return | -0.29% |
+| Mean excess vs SPY | +7.94% |
+| Mean Jensen's alpha | +6.53% |
+| Total P&L on these trades | $821.62 |
 | Win rate | 50.00% |
 | Signal IC | n/a |
 
@@ -60,6 +60,7 @@ Appended once per run, beside the daily log. Measures whether the trades we made
 | 2026-12-08 | 07:14 | snapshot | 10 | 10 | +2.84% | +8.77% | +7.74% | 50.00% | n/a | $3,779.05 | ALPACA_LIVE |
 | 2026-12-09 | 06:00 | snapshot | 10 | 10 | +2.89% | +8.36% | +7.40% | 50.00% | n/a | $3,704.32 | ALPACA_LIVE |
 | 2026-12-10 | 09:54 | snapshot | 10 | 10 | +1.65% | +7.12% | +6.16% | 50.00% | n/a | $3,041.17 | ALPACA_LIVE |
+| 2026-12-11 | 11:02 | snapshot | 10 | 10 | -0.29% | +7.94% | +6.53% | 50.00% | n/a | $821.62 | ALPACA_LIVE |
 
 ## Notes
 
