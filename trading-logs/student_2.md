@@ -6,16 +6,16 @@ Appended once per run by the trading pipeline and committed back to the reposito
 
 | Metric | Value |
 | --- | --- |
-| Runs recorded | 57 |
-| Latest equity | $102,279.12 |
-| Total P&L | $2,279.12 |
-| Total P&L % | +2.28% |
+| Runs recorded | 58 |
+| Latest equity | $102,396.24 |
+| Total P&L | $2,396.24 |
+| Total P&L % | +2.40% |
 | Best day | +3.47% on 2026-11-05 |
 | Worst day | -2.77% on 2026-10-23 |
 | Peak equity | $104,698.47 on 2026-11-10 |
 | Up days | 30 |
 | Down days | 25 |
-| Flat days | 2 |
+| Flat days | 3 |
 | Last data source | ALPACA_LIVE |
 | Last engine | deterministic_rule_engine |
 
@@ -82,10 +82,10 @@ Appended once per run by the trading pipeline and committed back to the reposito
 | 2026-12-23 | 01:35 | $101,600.92 | $18,068.84 | $285,305.66 | $854.11 | +0.85% | $1,600.92 | +1.60% | 7 | 4/4/6 | 0 | ALPACA_LIVE | deterministic_rule_engine | analyse |
 | 2026-12-24 | 01:41 | $102,040.93 | $18,068.84 | $286,435.48 | $357.23 | +0.35% | $2,040.93 | +2.04% | 7 | 5/5/4 | 0 | ALPACA_LIVE | deterministic_rule_engine | analyse |
 | 2026-12-25 | 01:33 | $102,279.12 | $18,068.84 | $287,217.48 | $174.74 | +0.17% | $2,279.12 | +2.28% | 7 | 5/4/5 | 0 | ALPACA_LIVE | deterministic_rule_engine | analyse |
+| 2026-12-26 | 01:30 | $102,396.24 | $18,068.84 | $287,376.73 | $0.00 | +0.00% | $2,396.24 | +2.40% | 7 | 5/4/5 | 0 | ALPACA_LIVE | deterministic_rule_engine | analyse |
 
 ## Notes
 
-- OHLCV for 14/14 symbols (plus 2 benchmark(s)) in 1 HTTP request(s); intraday bars for 14 symbol(s); 37 news article(s) in the last 48h; LLM disabled for this run (provider=none or --no-llm); the deterministic rule engine decides everything.; orders NOT submitted: mode=analyse, require_human_approval=True. Submission needs mode=execute AND REQUIRE_HUMAN_APPROVAL=false.; alpha logged: 10 trade(s), mean excess +8.42%
 - OHLCV for 14/14 symbols (plus 2 benchmark(s)) in 1 HTTP request(s); intraday bars for 14 symbol(s); 14 news article(s) in the last 48h; LLM disabled for this run (provider=none or --no-llm); the deterministic rule engine decides everything.; orders NOT submitted: mode=analyse, require_human_approval=True. Submission needs mode=execute AND REQUIRE_HUMAN_APPROVAL=false.; alpha logged: 10 trade(s), mean excess +8.77%
 - OHLCV for 14/14 symbols (plus 2 benchmark(s)) in 1 HTTP request(s); intraday bars for 14 symbol(s); 33 news article(s) in the last 48h; LLM disabled for this run (provider=none or --no-llm); the deterministic rule engine decides everything.; orders NOT submitted: mode=analyse, require_human_approval=True. Submission needs mode=execute AND REQUIRE_HUMAN_APPROVAL=false.; alpha logged: 10 trade(s), mean excess +8.36%
 - OHLCV for 14/14 symbols (plus 2 benchmark(s)) in 1 HTTP request(s); intraday bars for 14 symbol(s); 48 news article(s) in the last 48h; LLM disabled for this run (provider=none or --no-llm); the deterministic rule engine decides everything.; orders NOT submitted: mode=analyse, require_human_approval=True. Submission needs mode=execute AND REQUIRE_HUMAN_APPROVAL=false.; alpha logged: 10 trade(s), mean excess +7.12%
@@ -100,3 +100,4 @@ Appended once per run by the trading pipeline and committed back to the reposito
 - OHLCV for 14/14 symbols (plus 2 benchmark(s)) in 1 HTTP request(s); intraday bars for 14 symbol(s); 34 news article(s) in the last 48h; LLM disabled for this run (provider=none or --no-llm); the deterministic rule engine decides everything.; exits processed first; $30,830 of freed capital is available to this run's entries; high-beta sleeve is 0% of this run's entries, below the 30% mandate — the signal engine did not produce enough high-beta BUYs today; the mandate is measured on the whole book
 - OHLCV for 14/14 symbols (plus 2 benchmark(s)) in 1 HTTP request(s); intraday bars for 14 symbol(s); 21 news article(s) in the last 48h; LLM disabled for this run (provider=none or --no-llm); the deterministic rule engine decides everything.; exits processed first; $47,066 of freed capital is available to this run's entries; high-beta sleeve is 17% of this run's entries, below the 30% mandate — the signal engine did not produce enough high-beta BUYs today; the mandate is measured on the whole boo
 - OHLCV for 14/14 symbols (plus 2 benchmark(s)) in 1 HTTP request(s); intraday bars for 14 symbol(s); 15 news article(s) in the last 48h; LLM disabled for this run (provider=none or --no-llm); the deterministic rule engine decides everything.; exits processed first; $15,930 of freed capital is available to this run's entries; high-beta sleeve is 16% of this run's entries, below the 30% mandate — the signal engine did not produce enough high-beta BUYs today; the mandate is measured on the whole boo
+- OHLCV for 14/14 symbols (plus 2 benchmark(s)) in 1 HTTP request(s); intraday bars for 14 symbol(s); 9 news article(s) in the last 48h; LLM disabled for this run (provider=none or --no-llm); the deterministic rule engine decides everything.; exits processed first; $15,930 of freed capital is available to this run's entries; high-beta sleeve is 16% of this run's entries, below the 30% mandate — the signal engine did not produce enough high-beta BUYs today; the mandate is measured on the whole book
