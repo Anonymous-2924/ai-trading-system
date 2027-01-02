@@ -76,6 +76,7 @@ Appended once per run, beside the daily log. Measures whether the trades we made
 | 2026-12-30 | 02:04 | snapshot | 10 | 10 | +2.95% | +6.60% | +5.94% | 70.00% | n/a | $2,578.59 | ALPACA_LIVE |
 | 2026-12-31 | 01:51 | snapshot | 10 | 10 | +2.53% | +7.04% | +6.24% | 70.00% | n/a | $2,497.45 | ALPACA_LIVE |
 | 2027-01-01 | 02:01 | snapshot | 10 | 10 | +1.79% | +7.16% | +6.21% | 70.00% | n/a | $1,851.83 | ALPACA_LIVE |
+| 2027-01-02 | 02:08 | snapshot | 10 | 10 | +1.79% | +7.16% | +6.21% | 70.00% | n/a | $1,851.83 | ALPACA_LIVE |
 
 ## Notes
 
